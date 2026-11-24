@@ -1,7 +1,9 @@
 # EXPERIMENT--01-ALP-FOR-8086
-Name :
-Roll no 
-Date of experiment :
+**Name** : Annie Jenifsika A
+
+**Roll no** :212224230019
+
+**Date of experiment** :24/11/2026
 
 
 
@@ -78,25 +80,63 @@ Running The Emulator (emu8086) Intro 8086 Microprocessor Emulator, also known as
 ## Programs for arithmetic  operations
 
 ## Addition  of 8 bit ALP 
-
+```
+org 100h
+Mov ax,[1100h]
+Mov bx,[1102h]
+add ax,bx       
+Mov [1200h],ax
+Mov [1202h],dx
+hlt
+```
 
 
 ## Output  
- 
+ <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/a9919132-e17e-4a3f-ad39-acd81e2b33c4" />
+
 ## Subtraction   of 8 bit numbers  ALP 
- 
-## Output  
+ ```
+ org 100h
+Mov ax,[1100h]
+Mov bx,[1102h]
+sub ax,bx       
+Mov [1200h],ax
+Mov [1202h],dx
+hlt
+```
+## Output 
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/1e75ecb9-fead-4da9-be5a-f2000cbe10cb" />
+
 ## Multiplication alp 
+```
+org 100h
+Mov ax,[1100h]
+Mov bx,[1102h]
+mul bx       
+Mov [1200h],ax
+Mov [1202h],dx
+hlt
+```
  ## Output  
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/a41ad4c5-e990-42cf-8bc2-4d365a932c3a" />
 
 
 ## Division alp 
-
+```
+org 100h
+Mov ax,[1100h]
+Mov bx,[1102h]
+div bx       
+Mov [1200h],ax
+Mov [1202h],dx
+hlt
+```
 ## Output  
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/6212e672-da47-4fcb-97dd-43e62f39a801" />
 
 
 ## Result :
- 
+ Thus, the program has been executed successfully.
 
 
 

@@ -162,5 +162,8 @@ hlt
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a2d8a808-ea40-4df5-919b-c46a0cb08fdf" />
 
 
+## Handwritten calculations:
+[pmc exp1.pdf](https://github.com/user-attachments/files/36480893/pmc.exp1.pdf)
+
 ## Result :
 Thus, the program has been executed successfully.
